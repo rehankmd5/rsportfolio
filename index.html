@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Space-themed portfolio of Rehan Siddiqui — Aspiring Data Analyst & Data Scientist, B.Tech CSE (Data Science) student at GGI Ludhiana (IKGPTU)."
+  />
+  <title>Rehan Siddiqui | Space Data Portfolio</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2302040a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%2338bdf8' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='4.5' fill='%2338bdf8'/%3E%3Ccircle cx='24' cy='9' r='2.2' fill='%23ef4444'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts CDN: Space Grotesk (headings), Plus Jakarta Sans (body), JetBrains Mono (code/tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Deep-Space Interactive Background Layers -->
+  <div class="space-backdrop" aria-hidden="true">
+    <div class="nebula-layer nebula-blue-1" data-parallax="18"></div>
+    <div class="nebula-layer nebula-blue-2" data-parallax="-14"></div>
+    <div class="nebula-layer nebula-red-accent" data-parallax="10"></div>
+    <canvas id="space-canvas"></canvas>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#hero" class="brand-logo">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">REHAN<span class="brand-accent">.SPACE</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-links"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#workflow">Workflow</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#beyond-tech">Beyond Tech</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section id="hero" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="telemetry-pill">
+            <span class="red-beacon" aria-hidden="true"></span>
+            <span>B.TECH CSE (DATA SCIENCE) • 3RD SEMESTER</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Rehan Siddiqui</span>
+          </h1>
+
+          <p class="hero-subtitle">Aspiring Data Analyst &amp; Data Scientist</p>
+
+          <p class="hero-description">
+            Exploring patterns in data, building foundational analytics skills in Python, SQL, and Power BI,
+            and experimenting with sensor-driven hardware prototypes at GGI Ludhiana.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#certificates" class="btn btn-glass">View Certificates</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Main Photo in a Glowing Orbit Ring -->
+        <div class="hero-visual reveal" data-parallax="12">
+          <div class="orbit-frame">
+            <div class="orbit-halo" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-ring-outer" aria-hidden="true">
+              <span class="orbit-sat sat-blue"></span>
+              <span class="orbit-sat sat-red"></span>
+            </div>
+            <div class="orbit-ring orbit-ring-inner" aria-hidden="true">
+              <span class="orbit-sat sat-cyan"></span>
+            </div>
+
+            <div class="hero-photo-wrap">
+              <img
+                src="photo1.jpg.jpeg"
+                alt="Portrait of Rehan Siddiqui"
+                class="hero-photo"
+                width="360"
+                height="360"
+                fetchpriority="high"
+              />
+            </div>
+
+            <div class="orbit-badge orbit-badge-top float-gentle">
+              <span class="red-beacon" aria-hidden="true"></span>
+              <span>GGI Ludhiana</span>
+            </div>
+            <div class="orbit-badge orbit-badge-bottom float-gentle-alt">
+              <span>Data &amp; IoT Explorer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & EXPERIENCE SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 // MISSION BRIEF</span>
+          <h2 class="section-title">About &amp; Experience</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Second Photo -->
+          <div class="glass-card about-photo-card float-gentle reveal">
+            <div class="about-photo-frame">
+              <img
+                src="photo2.jpg.jpeg"
+                alt="Second photo of Rehan Siddiqui"
+                class="about-photo"
+                loading="lazy"
+                width="420"
+                height="520"
+              />
+            </div>
+            <div class="about-photo-caption">
+              <span class="mono-tag">REHAN SIDDIQUI</span>
+              <span class="red-dot-label"><span class="red-beacon" aria-hidden="true"></span> IKGPTU</span>
+            </div>
+          </div>
+
+          <div class="about-details">
+            <article class="glass-card info-card reveal">
+              <div class="card-icon-wrap" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3L2 8L12 13L22 8L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  <path d="M6 10.5V16C6 18.2 8.7 20 12 20C15.3 20 18 18.2 18 16V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div>
+                <span class="card-label">Education</span>
+                <h3 class="card-heading">B.Tech CSE (Data Science)</h3>
+                <p class="card-meta">3rd Semester • GGI Ludhiana (IKGPTU)</p>
+                <p class="card-body">
+                  Currently pursuing my Bachelor of Technology in Computer Science &amp; Engineering
+                  with a specialization in Data Science at Gulzar Group of Institutes (GGI), Ludhiana,
+                  affiliated with I.K. Gujral Punjab Technical University (IKGPTU).
+                </p>
+              </div>
+            </article>
+
+            <article class="glass-card info-card experience-card reveal">
+              <div class="card-icon-wrap accent-red" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2L15 8.5L22 9.3L17 14L18.3 21L12 17.5L5.7 21L7 14L2 9.3L9 8.5L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <span class="card-label">Experience</span>
+                <h3 class="card-heading">Coordinator, Innovation Lab &amp; VR Lab</h3>
+                <p class="card-meta">GGI Ludhiana</p>
+                <p class="card-body">
+                  Coordinating hands-on activities at the Innovation Lab and Virtual Reality (VR) Lab at GGI—helping
+                  manage lab sessions, supporting peer hardware &amp; sensor experiments, and encouraging collaborative
+                  prototyping on campus.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS AS ORBITING PLANETS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 // PLANETARY SYSTEM</span>
+          <h2 class="section-title">Skills in Orbit</h2>
+          <p class="section-subtitle">
+            Click or tap any orbiting planet to inspect the skill in my core toolkit.
+          </p>
+        </div>
+
+        <div class="skills-layout reveal">
+          <!-- Solar System Orbital Stage -->
+          <div class="solar-stage" aria-label="Orbiting skill planets">
+            <div class="solar-core" aria-hidden="true">
+              <span class="core-ring"></span>
+              <span class="core-label">DATA<br />CORE</span>
+            </div>
+
+            <!-- Orbit 1: Python -->
+            <div class="planet-orbit orbit-1">
+              <button
+                type="button"
+                class="planet-btn planet-python is-active"
+                data-skill="python"
+                aria-label="Inspect Python skill"
+              >
+                <span class="planet-sphere"></span>
+                <span class="planet-name">Python</span>
+              </button>
+            </div>
+
+            <!-- Orbit 2: C++ -->
+            <div class="planet-orbit orbit-2">
+              <button
+                type="button"
+                class="planet-btn planet-cpp"
+                data-skill="cpp"
+                aria-label="Inspect C++ skill"
+              >
+                <span class="planet-sphere has-ring"></span>
+                <span class="planet-name">C++</span>
+              </button>
+            </div>
+
+            <!-- Orbit 3: SQL -->
+            <div class="planet-orbit orbit-3">
+              <button
+                type="button"
+                class="planet-btn planet-sql"
+                data-skill="sql"
+                aria-label="Inspect SQL skill"
+              >
+                <span class="planet-sphere"></span>
+                <span class="planet-name">SQL</span>
+              </button>
+            </div>
+
+            <!-- Orbit 4: Power BI -->
+            <div class="planet-orbit orbit-4">
+              <button
+                type="button"
+                class="planet-btn planet-powerbi"
+                data-skill="powerbi"
+                aria-label="Inspect Power BI skill"
+              >
+                <span class="planet-sphere"></span>
+                <span class="planet-name">Power BI</span>
+              </button>
+            </div>
+
+            <!-- Orbit 5: Data Cleaning (basic) -->
+            <div class="planet-orbit orbit-5">
+              <button
+                type="button"
+                class="planet-btn planet-cleaning"
+                data-skill="cleaning"
+                aria-label="Inspect Data Cleaning basic skill"
+              >
+                <span class="planet-sphere"></span>
+                <span class="planet-name">Data Cleaning (basic)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Skill Inspector Glass Card + Quick Select Pills -->
+          <div class="skill-inspector-wrap">
+            <div class="glass-card skill-inspector" id="skill-inspector" aria-live="polite">
+              <div class="inspector-top">
+                <span class="mono-tag" id="skill-sector">ORBIT 01 // CORE LANGUAGE</span>
+                <span class="red-beacon" aria-hidden="true"></span>
+              </div>
+              <h3 class="inspector-title" id="skill-title">Python</h3>
+              <p class="inspector-desc" id="skill-desc">
+                Writing foundational scripts, practicing logic building, and learning data manipulation workflows
+                for Data Science coursework and projects.
+              </p>
+              <div class="inspector-focus" id="skill-focus">
+                <span class="chip">Scripting</span>
+                <span class="chip">Data Structures</span>
+                <span class="chip">Analytics Foundations</span>
+              </div>
+            </div>
+
+            <div class="skill-quick-list" role="tablist" aria-label="Skill selector">
+              <button type="button" class="skill-pill is-active" data-skill="python">Python</button>
+              <button type="button" class="skill-pill" data-skill="cpp">C++</button>
+              <button type="button" class="skill-pill" data-skill="sql">SQL</button>
+              <button type="button" class="skill-pill" data-skill="powerbi">Power BI</button>
+              <button type="button" class="skill-pill" data-skill="cleaning">Data Cleaning (basic)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKFLOW ANIMATION SECTION -->
+    <section id="workflow" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 // DATA PIPELINE</span>
+          <h2 class="section-title">Analytics Workflow</h2>
+          <p class="section-subtitle">
+            Watch data travel through each stage—tap any node to inspect the step.
+          </p>
+        </div>
+
+        <div class="glass-card workflow-shell reveal">
+          <div class="workflow-track" id="workflow-track">
+            <div class="workflow-conduit" aria-hidden="true">
+              <span class="workflow-pulse" id="workflow-pulse"></span>
+            </div>
+
+            <button type="button" class="workflow-step is-active" data-step="0">
+              <span class="step-index">01</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3V15M12 15L7 10M12 15L17 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M4 17V19C4 20.1 4.9 21 6 21H18C19.1 21 20 20.1 20 19V17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="step-name">Collect</span>
+            </button>
+
+            <span class="workflow-arrow" aria-hidden="true">&gt;</span>
+
+            <button type="button" class="workflow-step" data-step="1">
+              <span class="step-index">02</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M3 6H21L14 14V20L10 18V14L3 6Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="step-name">Clean</span>
+            </button>
+
+            <span class="workflow-arrow" aria-hidden="true">&gt;</span>
+
+            <button type="button" class="workflow-step" data-step="2">
+              <span class="step-index">03</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <ellipse cx="12" cy="6" rx="7" ry="3" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M5 6V12C5 13.7 8.1 15 12 15C15.9 15 19 13.7 19 12V6" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M5 12V18C5 19.7 8.1 21 12 21C15.9 21 19 19.7 19 18V12" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </span>
+              <span class="step-name">Query</span>
+            </button>
+
+            <span class="workflow-arrow" aria-hidden="true">&gt;</span>
+
+            <button type="button" class="workflow-step" data-step="3">
+              <span class="step-index">04</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 20H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  <rect x="6" y="12" width="3" height="6" rx="1" stroke="currentColor" stroke-width="1.8" />
+                  <rect x="11" y="8" width="3" height="10" rx="1" stroke="currentColor" stroke-width="1.8" />
+                  <rect x="16" y="5" width="3" height="13" rx="1" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+              </span>
+              <span class="step-name">Visualize</span>
+            </button>
+
+            <span class="workflow-arrow" aria-hidden="true">&gt;</span>
+
+            <button type="button" class="workflow-step" data-step="4">
+              <span class="step-index">05</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M9 18H15M10 21H14M12 3C8.7 3 6 5.7 6 9C6 11.2 7.2 13.1 9 14.2V15.5C9 16.1 9.4 16.5 10 16.5H14C14.6 16.5 15 16.1 15 15.5V14.2C16.8 13.1 18 11.2 18 9C18 5.7 15.3 3 12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="step-name">Insights</span>
+            </button>
+          </div>
+
+          <div class="workflow-detail" id="workflow-detail" aria-live="polite">
+            <span class="mono-tag" id="workflow-tag">STAGE 01 // COLLECT</span>
+            <p id="workflow-summary">
+              Gather raw records from CSV files, databases, or hardware sensors into a structured starting dataset.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 // HARDWARE &amp; AUTOMATION LAB</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Arduino and sensor-based prototypes built and programmed in Arduino IDE.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Smart Traffic Light -->
+          <article class="glass-card project-card float-gentle reveal">
+            <div class="project-media">
+              <img
+                src="assets/project-traffic.jpg"
+                alt="AI illustration of an Arduino Uno smart traffic light prototype with IR sensors and LEDs"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+              <span class="ai-badge">AI illustration</span>
+            </div>
+            <div class="project-body">
+              <span class="mono-tag">PROTOTYPE 01</span>
+              <h3 class="project-title">Smart Traffic Light</h3>
+              <p class="project-desc">
+                An automated traffic signal prototype using Arduino Uno and IR sensors to detect vehicle presence
+                and switch LED signal states dynamically for smoother lane control.
+              </p>
+              <ul class="tech-chips" aria-label="Components used">
+                <li>Arduino Uno</li>
+                <li>IR sensors</li>
+                <li>LEDs</li>
+                <li>Arduino IDE</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 2: Smart Luxury Home -->
+          <article class="glass-card project-card float-gentle-alt reveal">
+            <div class="project-media">
+              <img
+                src="assets/project-home.jpg"
+                alt="AI illustration of an Arduino smart luxury home model with PIR sensor, temperature sensor, relay module, and DC fan"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+              <span class="ai-badge">AI illustration</span>
+            </div>
+            <div class="project-body">
+              <span class="mono-tag">PROTOTYPE 02</span>
+              <h3 class="project-title">Smart Luxury Home</h3>
+              <p class="project-desc">
+                Home automation setup combining PIR motion detection and temperature sensing with an Arduino,
+                relay module, and DC fan to automate room lighting and cooling responses.
+              </p>
+              <ul class="tech-chips" aria-label="Components used">
+                <li>Arduino</li>
+                <li>PIR sensor</li>
+                <li>Temperature sensor</li>
+                <li>Relay module</li>
+                <li>DC fan</li>
+                <li>Arduino IDE</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3: Smart Gas Detection -->
+          <article class="glass-card project-card float-gentle reveal">
+            <div class="project-media">
+              <img
+                src="assets/project-gas.jpg"
+                alt="AI illustration of an Arduino smart gas detection circuit with MQ-2 gas sensor, buzzer, and LED"
+                loading="lazy"
+                width="640"
+                height="360"
+              />
+              <span class="ai-badge">AI illustration</span>
+            </div>
+            <div class="project-body">
+              <span class="mono-tag">PROTOTYPE 03</span>
+              <h3 class="project-title">Smart Gas Detection</h3>
+              <p class="project-desc">
+                A safety alert circuit built with Arduino and an MQ-2 gas sensor that monitors surrounding gas levels
+                and triggers an audible buzzer alongside an alert LED when threshold levels rise.
+              </p>
+              <ul class="tech-chips" aria-label="Components used">
+                <li>Arduino</li>
+                <li>MQ-2 gas sensor</li>
+                <li>Buzzer</li>
+                <li>LED</li>
+                <li>Arduino IDE</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES FLOATING GALLERY -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 // CREDENTIALS ORBIT</span>
+          <h2 class="section-title">Certificates Gallery</h2>
+          <p class="section-subtitle">
+            Click or tap any floating certificate to enlarge and inspect it clearly.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <button
+            type="button"
+            class="glass-card cert-card float-gentle reveal"
+            data-cert-src="cert-python.jpg.jpeg"
+            data-cert-title="Complete 2026 Python Bootcamp: Learn Python from Scratch"
+            data-cert-issuer="CodeWithHarry • Course Certificate"
+          >
+            <div class="cert-thumb-wrap">
+              <img
+                src="cert-python.jpg.jpeg"
+                alt="Certificate for Complete 2026 Python Bootcamp by CodeWithHarry"
+                loading="lazy"
+                width="480"
+                height="340"
+              />
+              <span class="cert-zoom-hint">Click to enlarge</span>
+            </div>
+            <div class="cert-info">
+              <h3>Python Bootcamp</h3>
+              <p>CodeWithHarry</p>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="glass-card cert-card float-gentle-alt reveal"
+            data-cert-src="cert-cpp.jpg.jpeg"
+            data-cert-title="Introduction to C plus plus"
+            data-cert-issuer="Simplilearn SkillUP • Certificate of Completion"
+          >
+            <div class="cert-thumb-wrap">
+              <img
+                src="cert-cpp.jpg.jpeg"
+                alt="Certificate for Introduction to C plus plus by Simplilearn SkillUP"
+                loading="lazy"
+                width="480"
+                height="340"
+              />
+              <span class="cert-zoom-hint">Click to enlarge</span>
+            </div>
+            <div class="cert-info">
+              <h3>Introduction to C++</h3>
+              <p>Simplilearn SkillUP</p>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="glass-card cert-card float-gentle reveal"
+            data-cert-src="cert-hackathon.jpeg"
+            data-cert-title="Hackathon 4.0 — Smart Automation (Consolation Position)"
+            data-cert-issuer="GNA University • Certificate of Appreciation"
+          >
+            <div class="cert-thumb-wrap">
+              <img
+                src="cert-hackathon.jpeg"
+                alt="Hackathon 4.0 Certificate of Appreciation from GNA University"
+                loading="lazy"
+                width="480"
+                height="340"
+              />
+              <span class="cert-zoom-hint">Click to enlarge</span>
+            </div>
+            <div class="cert-info">
+              <h3>Hackathon 4.0</h3>
+              <p>GNA University • Smart Automation</p>
+            </div>
+          </button>
+
+          <button
+            type="button"
+            class="glass-card cert-card float-gentle-alt reveal"
+            data-cert-src="cert-sensors.jpeg"
+            data-cert-title="Smart Sensors &amp; Materials Hands-on Training Workshop"
+            data-cert-issuer="GGI Centre of Excellence — Intelligent IoT Solutions"
+          >
+            <div class="cert-thumb-wrap">
+              <img
+                src="cert-sensors.jpeg"
+                alt="Certificate of Training for Smart Sensors and Materials Workshop at GGI"
+                loading="lazy"
+                width="480"
+                height="340"
+              />
+              <span class="cert-zoom-hint">Click to enlarge</span>
+            </div>
+            <div class="cert-info">
+              <h3>Smart Sensors &amp; Materials</h3>
+              <p>GGI Centre of Excellence</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEYOND TECH SECTION -->
+    <section id="beyond-tech" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">06 // CREATIVE FREQUENCY</span>
+          <h2 class="section-title">Beyond Tech</h2>
+          <p class="section-subtitle">
+            Creative pursuits outside coding, datasets, and circuit boards.
+          </p>
+        </div>
+
+        <div class="beyond-grid">
+          <article class="glass-card beyond-card float-gentle reveal">
+            <div class="beyond-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path d="M9 18V5L21 3V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+            </div>
+            <h3>Singing</h3>
+            <p>Expressing rhythm, melody, and vocal harmony during creative breaks.</p>
+          </article>
+
+          <article class="glass-card beyond-card float-gentle-alt reveal">
+            <div class="beyond-icon accent-red" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path d="M12 19L19 12L22 15L15 22L12 19Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M18 13L16.5 5.5L2 2L5.5 16.5L13 18L18 13Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                <path d="M2 2L9.5 9.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Sketching</h3>
+            <p>Translating imagination onto paper with freehand pencil work and shading.</p>
+          </article>
+
+          <article class="glass-card beyond-card float-gentle reveal">
+            <div class="beyond-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <rect x="9" y="2" width="6" height="11" rx="3" stroke="currentColor" stroke-width="1.8" />
+                <path d="M5 10V11C5 14.9 8.1 18 12 18C15.9 18 19 14.9 19 11V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                <path d="M12 18V22M8 22H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Voice Modulation</h3>
+            <p>Practicing vocal tone, pacing, and expressive delivery for storytelling and hosting.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="glass-card contact-card reveal">
+          <div class="contact-header">
+            <span class="section-kicker">07 // OPEN CHANNEL</span>
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-subtitle">
+              Open to data analytics learning opportunities, internships, and collaborative projects.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="contact-channel">
+              <span class="channel-label">Email</span>
+              <a href="mailto:rehankmd5@gmail.com" class="channel-link">rehankmd5@gmail.com</a>
+              <button type="button" class="btn btn-glass btn-small" id="copy-email-btn" data-email="rehankmd5@gmail.com">
+                Copy Email
+              </button>
+            </div>
+
+            <div class="contact-channel">
+              <span class="channel-label">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/md-rehan-917668381"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="channel-link"
+              >
+                linkedin.com/in/md-rehan-917668381
+              </a>
+              <a
+                href="https://www.linkedin.com/in/md-rehan-917668381"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-small"
+              >
+                Visit Profile
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Rehan Siddiqui • B.Tech CSE (Data Science), GGI Ludhiana (IKGPTU)</p>
+      <a href="#top" class="back-to-top">Back to Orbit &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Certificate Lightbox Modal -->
+  <div
+    class="lightbox"
+    id="cert-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog glass-card">
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightbox-close"
+        aria-label="Close certificate preview"
+      >
+        &times;
+      </button>
+      <div class="lightbox-image-wrap">
+        <img id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <div>
+          <h3 id="lightbox-title">Certificate Title</h3>
+          <p id="lightbox-issuer">Issuer</p>
+        </div>
+        <div class="lightbox-nav">
+          <button type="button" class="btn btn-glass btn-small" id="lightbox-prev" aria-label="Previous certificate">
+            &larr; Prev
+          </button>
+          <button type="button" class="btn btn-glass btn-small" id="lightbox-next" aria-label="Next certificate">
+            Next &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
